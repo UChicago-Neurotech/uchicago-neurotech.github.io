@@ -1,11 +1,12 @@
 {
   "name": "UChicago Neurotech",
-  "description": "[One-sentence description for search results and link previews.]",
+  "description": "A University of Chicago student organization building brain-computer interfaces across hardware, software, and machine learning.",
+  "image": "/images/branding/logo.png",
   "email": "iroblesrazzaq@uchicago.edu",
   "banner": {
-    "show": true,
-    "text": "2026-27 applications now open",
-    "href": "https://forms.gle/W6xA4tQ85CP132Kc8"
+    "show": false,
+    "text": "",
+    "href": ""
   },
   "socials": [
     {
